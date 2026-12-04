@@ -28,10 +28,11 @@ INSTRUCTIONS : Need to respond in 5 bullet points, under 100 words, with one rea
 | Copilot | after |  |  |  |  |
 
 ## Failure observed
-
+Before prompt engieeniring , the model dumped a huge response
 ## Change made
-
+We structured the prompt with ROLE , TASK , CONTEXT and INSTRUCTIONS
 ## Result after change
-Improved / No change / Worse
+Improved 
 
 ## Honest conclusion
+Its performing Good
