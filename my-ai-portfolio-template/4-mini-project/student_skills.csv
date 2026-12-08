@@ -1,0 +1,101 @@
+student_id,branch,cgpa,aptitude_score,coding_score,skills,target_role
+STU001,IT,8.55,46,95,Tableau;Excel;SQL;Communication,Data Analyst
+STU002,EEE,5.62,60,89,Python;Java;Git,Software Developer
+STU003,EEE,9.81,78,33,Node.js;JavaScript;HTML;React;CSS;Git;Problem Solving,Web Developer
+STU004,CSE,8.78,50,68,Circuit Design;Electrical Machines;AutoCAD,Electrical Engineer
+STU005,CSE,5.71,64,57,SQL;Ethical Hacking;Networking;Wireshark;Python,Cybersecurity Analyst
+STU006,CSE,7.14,82,65,React;JavaScript;Git,Web Developer
+STU007,ECE,6.71,63,61,Embedded C;C++;PCB Design;Excel,Embedded Systems Engineer
+STU008,AIDS,9.44,75,47,Python;C++;SQL;Java;Git,Software Developer
+STU009,IT,7.93,89,94,Structural Analysis;Surveying;Revit;Estimation;AutoCAD;STAAD.Pro,Civil Engineer
+STU010,EEE,9.37,54,100,SolidWorks;GD&T;ANSYS;AutoCAD,Mechanical Design Engineer
+STU011,ECE,9.87,36,34,Power Systems;Electrical Machines;AutoCAD,Electrical Engineer
+STU012,IT,9.79,68,84,SQL;Networking;Python;Linux;Ethical Hacking;Communication,Cybersecurity Analyst
+STU013,AIDS,7.93,35,96,SQL;Deep Learning;Machine Learning;Problem Solving,AI/ML Engineer
+STU014,MECH,9.45,45,30,AutoCAD;STAAD.Pro;Estimation;Problem Solving,Civil Engineer
+STU015,IT,9.76,56,53,Estimation;Revit;Structural Analysis,Civil Engineer
+STU016,CIVIL,8.42,91,86,Azure;Kubernetes;Python;Linux;Docker;AWS,Cloud Engineer
+STU017,EEE,6.54,63,20,SQL;Python;Excel;Statistics,Data Analyst
+STU018,CSE,6.75,97,47,Python;Data Structures;C++;Git,Software Developer
+STU019,CIVIL,7.09,87,79,Machine Learning;TensorFlow;NumPy;Python;Deep Learning;SQL,AI/ML Engineer
+STU020,AIDS,5.99,59,44,Python;SQL;C++,Software Developer
+STU021,CIVIL,7.49,47,26,Surveying;Revit;STAAD.Pro;Estimation;Communication,Civil Engineer
+STU022,IT,7.67,86,27,Python;Linux;Ethical Hacking,Cybersecurity Analyst
+STU023,ECE,8.48,97,39,Power Systems;Circuit Design;Electrical Machines;Git,Electrical Engineer
+STU024,ECE,8.13,99,87,C;Embedded C;PCB Design;Arduino;Communication,Embedded Systems Engineer
+STU025,ECE,6.56,50,92,Java;Python;Git,Software Developer
+STU026,ECE,8.04,75,53,Kubernetes;AWS;Docker,Cloud Engineer
+STU027,ECE,7.56,44,21,CATIA;ANSYS;SolidWorks;3D Modeling,Mechanical Design Engineer
+STU028,EEE,6.1,79,28,AWS;Kubernetes;Azure,Cloud Engineer
+STU029,ECE,8.0,48,37,SolidWorks;ANSYS;CATIA;GD&T;AutoCAD,Mechanical Design Engineer
+STU030,MECH,6.45,78,46,Tableau;Statistics;SQL;Git,Data Analyst
+STU031,IT,8.97,68,40,Arduino;C;Embedded C;PCB Design;C++;Microcontrollers;Teamwork,Embedded Systems Engineer
+STU032,IT,8.12,53,75,Estimation;AutoCAD;Structural Analysis;Surveying;STAAD.Pro;Revit,Civil Engineer
+STU033,ECE,7.09,87,99,C++;Python;Data Structures;Git;SQL,Software Developer
+STU034,IT,9.02,87,51,Machine Learning;SQL;TensorFlow;Python;Teamwork,AI/ML Engineer
+STU035,MECH,7.07,64,48,TensorFlow;Python;SQL;Excel,AI/ML Engineer
+STU036,CSE,9.3,77,23,JavaScript;Git;HTML;CSS;Node.js;React,Web Developer
+STU037,CSE,7.06,75,75,Embedded C;Arduino;C;Microcontrollers,Embedded Systems Engineer
+STU038,CIVIL,5.51,60,66,Wireshark;Ethical Hacking;Linux;Excel,Cybersecurity Analyst
+STU039,EEE,8.5,76,71,Statistics;Excel;Python;Tableau;SQL,Data Analyst
+STU040,IT,6.28,73,71,C++;Microcontrollers;Embedded C;Arduino,Embedded Systems Engineer
+STU041,CIVIL,7.49,62,85,C++;Java;SQL;Data Structures;Git,Software Developer
+STU042,EEE,8.53,63,45,Deep Learning;NumPy;SQL;Problem Solving,AI/ML Engineer
+STU043,ECE,9.49,59,69,Java;SQL;Python,Software Developer
+STU044,EEE,7.59,66,35,PLC;MATLAB;AutoCAD;Electrical Machines;Git,Electrical Engineer
+STU045,EEE,8.85,95,77,SQL;NumPy;Deep Learning;Machine Learning;TensorFlow;Python,AI/ML Engineer
+STU046,MECH,6.56,77,60,Node.js;React;CSS;Git;JavaScript;Teamwork,Web Developer
+STU047,CIVIL,5.79,87,62,SQL;Tableau;Power BI;Excel;Problem Solving,Data Analyst
+STU048,CIVIL,9.74,73,69,AutoCAD;Revit;Surveying;Estimation;Structural Analysis;STAAD.Pro,Civil Engineer
+STU049,AIDS,7.25,86,41,Power Systems;PLC;Circuit Design;AutoCAD,Electrical Engineer
+STU050,AIDS,8.48,45,74,Estimation;Structural Analysis;AutoCAD;Revit,Civil Engineer
+STU051,ECE,7.02,83,55,AutoCAD;STAAD.Pro;Surveying;Revit;Teamwork,Civil Engineer
+STU052,AIDS,7.07,43,25,MATLAB;Power Systems;Electrical Machines;Circuit Design;AutoCAD,Electrical Engineer
+STU053,AIDS,8.04,62,79,Java;Python;Data Structures;Git;Communication,Software Developer
+STU054,IT,9.68,83,70,C++;Embedded C;C;Microcontrollers;PCB Design;Communication,Embedded Systems Engineer
+STU055,IT,6.86,50,92,Node.js;CSS;HTML,Web Developer
+STU056,AIDS,9.2,48,75,Git;SQL;C++;Python;Java;Excel,Software Developer
+STU057,MECH,7.92,96,79,Surveying;Revit;STAAD.Pro;Structural Analysis,Civil Engineer
+STU058,EEE,8.06,83,63,Linux;Azure;AWS;Kubernetes;Python;Excel,Cloud Engineer
+STU059,CSE,8.66,70,91,Revit;Surveying;Structural Analysis;Estimation;STAAD.Pro;Git,Civil Engineer
+STU060,CSE,6.58,95,82,Python;Linux;Wireshark;Ethical Hacking,Cybersecurity Analyst
+STU061,EEE,6.88,82,80,C++;Java;SQL,Software Developer
+STU062,CIVIL,6.54,59,60,Wireshark;Ethical Hacking;Networking;Linux;SQL;Teamwork,Cybersecurity Analyst
+STU063,CSE,9.89,71,32,Linux;SQL;Wireshark;Ethical Hacking,Cybersecurity Analyst
+STU064,AIDS,6.07,40,26,CSS;JavaScript;Git;React;HTML,Web Developer
+STU065,CIVIL,7.61,91,63,PCB Design;Microcontrollers;C;Embedded C,Embedded Systems Engineer
+STU066,ECE,6.18,73,30,SQL;Python;Git;Java;C++;Communication,Software Developer
+STU067,ECE,6.84,89,59,Statistics;Tableau;SQL;Excel;Power BI;Python,Data Analyst
+STU068,CIVIL,6.69,45,40,Kubernetes;AWS;Azure,Cloud Engineer
+STU069,ECE,8.17,72,24,Machine Learning;Python;TensorFlow,AI/ML Engineer
+STU070,ECE,9.05,60,74,PCB Design;Microcontrollers;C;Arduino;Embedded C,Embedded Systems Engineer
+STU071,CSE,9.07,71,76,SQL;Linux;Networking;Python;Problem Solving,Cybersecurity Analyst
+STU072,CSE,8.19,90,61,Structural Analysis;Surveying;STAAD.Pro;Estimation;Revit,Civil Engineer
+STU073,CIVIL,8.53,69,93,C;C++;PCB Design,Embedded Systems Engineer
+STU074,CSE,7.62,87,62,NumPy;TensorFlow;Deep Learning;Python;Machine Learning;SQL,AI/ML Engineer
+STU075,MECH,7.3,39,78,Excel;Power BI;Statistics;SQL,Data Analyst
+STU076,CSE,7.94,87,26,CATIA;AutoCAD;ANSYS;3D Modeling;GD&T,Mechanical Design Engineer
+STU077,ECE,9.67,91,82,Ethical Hacking;Wireshark;SQL;Python;Networking;Problem Solving,Cybersecurity Analyst
+STU078,CSE,5.92,49,79,Data Structures;Java;C++;SQL;Excel,Software Developer
+STU079,CSE,6.15,59,96,SQL;Deep Learning;NumPy;Machine Learning;TensorFlow;Python;Git,AI/ML Engineer
+STU080,CIVIL,7.78,35,56,Deep Learning;TensorFlow;SQL,AI/ML Engineer
+STU081,IT,6.95,59,50,C++;Microcontrollers;Embedded C;PCB Design;Arduino;C,Embedded Systems Engineer
+STU082,CIVIL,9.61,83,69,Power Systems;MATLAB;Circuit Design;Electrical Machines,Electrical Engineer
+STU083,IT,7.56,53,72,Python;Machine Learning;Deep Learning;SQL;NumPy;TensorFlow,AI/ML Engineer
+STU084,AIDS,7.29,45,62,TensorFlow;Deep Learning;NumPy,AI/ML Engineer
+STU085,AIDS,9.64,64,31,Networking;Wireshark;Python;SQL;Ethical Hacking;Linux,Cybersecurity Analyst
+STU086,EEE,5.71,42,57,Power BI;SQL;Excel,Data Analyst
+STU087,MECH,9.42,65,83,SolidWorks;3D Modeling;ANSYS;CATIA;AutoCAD;GD&T;Git,Mechanical Design Engineer
+STU088,CIVIL,9.55,94,56,TensorFlow;Deep Learning;SQL;Machine Learning,AI/ML Engineer
+STU089,IT,8.61,93,58,Python;Wireshark;Networking;Ethical Hacking;Excel,Cybersecurity Analyst
+STU090,ECE,6.83,85,55,MATLAB;PLC;Power Systems;Circuit Design;AutoCAD;Electrical Machines,Electrical Engineer
+STU091,CSE,6.54,80,48,Kubernetes;Docker;Linux,Cloud Engineer
+STU092,IT,5.65,81,36,Git;CSS;HTML;JavaScript;React;Excel,Web Developer
+STU093,CSE,9.44,81,87,PCB Design;Microcontrollers;C++;C;Arduino,Embedded Systems Engineer
+STU094,CIVIL,9.12,94,29,Arduino;Microcontrollers;PCB Design;Embedded C,Embedded Systems Engineer
+STU095,ECE,7.55,68,94,Node.js;JavaScript;HTML;CSS;React;Git,Web Developer
+STU096,EEE,6.98,63,28,3D Modeling;SolidWorks;ANSYS;Git,Mechanical Design Engineer
+STU097,IT,6.87,98,34,Structural Analysis;Surveying;AutoCAD;Estimation;STAAD.Pro,Civil Engineer
+STU098,CSE,8.63,88,95,React;Git;JavaScript;Node.js,Web Developer
+STU099,IT,6.48,91,50,SQL;Python;TensorFlow;Deep Learning;Machine Learning;NumPy;Teamwork,AI/ML Engineer
+STU100,AIDS,6.35,50,78,3D Modeling;CATIA;GD&T;Teamwork,Mechanical Design Engineer
