@@ -2,4 +2,4 @@
 NAME : HARISH RAJ J
 DEPT:  Mechanical
 BRANCH: B.E
-SKILLS: AutoCAD,SolidWorks
+SKILLS: AutoCAD,SolidWorks,basic python
