@@ -1,4 +1,4 @@
 # my-ai-portfolio
 NAME : HARISH RAJ J
-DEPT: 
-BRANCH: 
+DEPT:  Mechanical
+BRANCH: B.E
