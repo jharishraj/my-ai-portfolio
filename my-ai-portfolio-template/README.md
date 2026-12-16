@@ -10,8 +10,7 @@ I'm Harish Raj, a third-year B.E. Mechanical Engineering student at Sathyabama I
  Skills I learned
 - AutoCAD
 - SolidWorks
-- basic python
-- 
+- basic python 
 
 ## My work
 | Day | Folder | What is inside |
