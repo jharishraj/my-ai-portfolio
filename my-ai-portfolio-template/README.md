@@ -1,14 +1,16 @@
 # My AI Portfolio
 
 Name:HARISH RAJ J
-Course: Generative AI 
-**Batch / Year:** 
+Course:MECHANICAL
+Batch / Year: 2024-2028 / 3rd year
 
-## About me
-Write 2 to 3 lines about yourself.
+About me
+I'm Harish Raj, a third-year B.E. Mechanical Engineering student at Sathyabama Institute of Science and Technology. I'm interested in learning new technologies, improving my technical skills, and exploring how AI can solve real-world problems.
 
-## Skills I learned
-- 
+ Skills I learned
+- AutoCAD
+- SolidWorks
+- basic python
 - 
 
 ## My work
