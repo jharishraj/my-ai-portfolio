@@ -1,7 +1,7 @@
 # My AI Portfolio
 
-**Name:** 
-**Course:** Generative AI 
+Name:HARISH RAJ J
+Course: Generative AI 
 **Batch / Year:** 
 
 ## About me
