@@ -5,7 +5,7 @@
 
 ## Weak prompt (before)
 ```
-paste the original prompt here
+summarize the text below - <content in transformer architecture : source - wikipedia> 
 ```
 
 ## Improved prompt (after)
